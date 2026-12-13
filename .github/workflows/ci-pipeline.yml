@@ -68,7 +68,7 @@ jobs:
   permissions:
         actions: read
         contents: read
-        security-events: write # Required to upload the analysis results
+        security-events: write # Required to upload the analysis results :D
         issues: write
   strategy:
    matrix: 
@@ -104,8 +104,8 @@ jobs:
         with:
           fetch-depth: 0  # Shallow clones should be disabled for a better relevancy of analysis
       # This step should build, test and generate coverage reports
-      # - name: Build and test
-      #   run: <build + test + generate coverage reports>
+      # - name: Build and test 
+      #   run: <build + test + generate coverage reports here>
       - name: Downlaod Coverage Report
         uses : actions/download-artifact@v7
         with:
